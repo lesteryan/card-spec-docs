@@ -1,0 +1,686 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html lang="en-US">
+  <head>
+    <!-- Copyright (c) 1998, 2010, Oracle and/or its affiliates. All rights reserved. Use is subject to license terms. -->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="Content-Language" content="en-US">
+    <title>Release Notes - Classic Edition Specifications, Java Card
+      Platform, Version 3.0.5</title>
+    <link rel="stylesheet" href="document.css" type="text/css">
+  </head>
+  <body>
+    <div class="MastheadPane">
+      <table class="MastheadTable" summary="This table is for formatting
+        purposes only." width="100%">
+        <tbody>
+          <tr class="titlebar">
+            <th id="c1">
+              <h2 class="DocTitle">Release Notes</h2>
+            </th>
+            <th id="c2" class="smallLogo"><a
+                href="http://www.oracle.com"><img
+                  src="shared/smallOracleLogo.gif" alt="Oracle logo"></a></th>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <hr class="red">
+    <div class="MastheadDateBuild">
+      <table summary="This table is for formatting purposes only."
+        width="100%">
+        <tbody>
+          <tr valign="top">
+            <th id="c5">
+              <h2 class="DocTitle">Specifications for the Java Card 3
+                Platform<br>
+              </h2>
+            </th>
+            <th id="c4" rowspan="3" class="smallLogo"><img
+                src="shared/Java_clr_hori_interval.gif" alt="Java coffee
+                cup logo"></th>
+          </tr>
+          <tr valign="top">
+            <th id="c3">
+              <h3 class="SubTitle">Version 3.0.5, Classic Edition<br>
+              </h3>
+            </th>
+          </tr>
+          <tr valign="top">
+            <td headers="c3">
+              <h4 class="TitleDate">June 2015<br>
+              </h4>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <a name="top"></a>
+    <h2 style="color: rgb(127, 127, 127);">Table of Contents</h2>
+    <div class="embeddedtoc">
+      <p class="level1"><a href="#acknowledgment">1. Acknowledgment</a></p>
+      <p class="level1"><a href="#Overview">2. Overview</a></p>
+      <p class="level1"><a href="#Prerequisites">3. Supported Platforms</a></p>
+      <p class="level1"><a href="#Install">4. Installation Instructions</a><br>
+      </p>
+      <p class="level1"><a href="#5._Changes_in_the_Classic_Edition_">5.
+          Changes in the Classic Edition Specifications Since Version
+          3.0.4</a><br>
+      </p>
+      <p class="level1"><a href="#Known">6. Bugs Fixed in Version 3.0.5
+        </a></p>
+      <p class="level1"><a href="#Feedback">7. Product Information</a><br>
+      </p>
+    </div>
+    <a name="top"></a> <a name="acknowledgment"></a>
+    <h2 style="color: rgb(127, 127, 127);">1. Acknowledgment</h2>
+    <p>Dedicated to Tanjore (Ravi) Ravishankar, 1958 - 2015. His leadership, passion and devotion inspired us all</p>
+    <p class="navtop"><a href="#top">Top&nbsp;<img
+          src="shared/topicon.gif" alt="go to TOC"></a></p>
+    <a name="top"></a> <a name="Overview"></a>
+    <h2 style="color: rgb(127, 127, 127);">2. Overview</h2>
+    <p>These release notes describe the specifications for the Java Card
+      3 Platform, Version 3.0.5, Classic Edition<span style="color:
+        rgb(0, 0, 0);">. The Java Card 3 platform consists of versions
+        3.0, 3.0.1, 3.0.4 and 3.0.5 of the specifications and versions
+        3.0.1, 3.0.2, 3.0.3, 3.0.4 and 3.0.5 of the development kit.</span>
+      <br>
+    </p>
+    <p>The Java Card platform is available in two editions, Classic and
+      Connected. This Version 3.0.5 release of the specifications is for
+      the Classic Edition; the Connected Edition specifications are not
+      included in this release.<br>
+    </p>
+    <p>This release of the Classic Edition specifications is based on an
+      evolution of Version 3.0.4 of the Classic Edition specifications,
+      and targets more resource-constrained devices that support
+      applet-based applications. This release introduces more security
+      features/updates to protect against attacks and better alignment
+      with other industry standards. Also included are bug fixes and
+      clarifications against the Java Card Classic Edition
+      specifications, Version 3.0.4, and new security algorithms. <br>
+    </p>
+    <ul>
+    </ul>
+    <table style="width: 100%; text-align: left;" border="2"
+      cellpadding="2" cellspacing="2">
+      <tbody>
+        <tr>
+          <td style="vertical-align: top; width: 35%; color: rgb(127,
+            127, 127);"><span style="font-weight: bold;">CLASSIC EDITION
+            </span><span style="font-weight: bold;">SPECIFICATION</span>
+          </td>
+          <td style="vertical-align: top; color: rgb(127, 127, 127);"><span
+              style="font-weight: bold;">DESCRIPTION</span> </td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top; width: 35%;"><i><a
+                name="classicREspec"></a>Runtime Environment
+              Specification, <br>
+              Java Card Platform, <br>
+              Classic Edition, Version 3.0.5</i><br>
+          </td>
+          <td style="vertical-align: top;">This specification describes
+            the runtime environment (RE) for the Classic Edition of the
+            Java Card Platform. This RE mirrors those REs found in
+            previous releases of the Java Card platform, including
+            v3.0.4, v3.0.1 and v2.2.2. <br>
+          </td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top; width: 35%;"><i><a
+                name="classicAPI"></a>Application Programming Interface,
+              <br>
+              Java Card Platform, <br>
+              Classic Edition, Version 3.0.5</i><br>
+          </td>
+          <td style="vertical-align: top;">This API defines a set of
+            classes upon which Java Card technology-based applets can be
+            constructed. This API mirrors those APIs found in previous
+            releases of the Java Card platform, including v3.0.4, v3.0.1
+            and v2.2.2.<br>
+          </td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top; width: 35%;"><i>Virtual
+              Machine Specification,<br>
+              Java Card Platform, <br>
+              Classic Edition, Version 3.0.5</i><br>
+          </td>
+          <td style="vertical-align: top;"><span style="color: rgb(0, 0,
+              0);"></span>This specification describes the virtual
+            machine for the Classic Edition of the Java Card Platform.
+            This VM mirrors those VMs found in previous releases of the
+            Java Card platform, including v3.0.4, v3.0.1 and v2.2.2.<br>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <br>
+    <p class="navtop"><a href="#top">Top&nbsp;<img
+          src="shared/topicon.gif" alt="go to TOC"></a></p>
+    <a name="Prerequisites"></a>
+    <h2 style="color: rgb(127, 127, 127);">3. Supported Platforms</h2>
+    <p>The documents are accessible on any computer system with an <tt>unzip</tt>
+      utility, Adobe Acrobat Reader (version 4.0 or later), and a
+      CSS-compliant web browser.<br>
+      <br>
+      HTML can be viewed with any CSS-compliant browser software, such
+      as:</p>
+    <ul>
+      <li>Internet Explorer, version 5.0 or later </li>
+      <li>Mozilla Firefox, version 11.0 or later </li>
+    </ul>
+    <p>PDF files can be viewed in your web browser <i>with an
+        appropriate plugin</i> or in Adobe® Acrobat Reader. Most recent
+      browsers include the PDF reader plugin. If your browser does not,
+      you can download the plugin from the browser vendor's web site or
+      the Adobe web site at <font color="#0000ff"><a
+          href="http://www.adobe.com/products/acrobat/readstep.html">http://www.adobe.com/products/acrobat/readstep.html</a>.</font></p>
+    <p> </p>
+    <ul>
+    </ul>
+    <p class="navtop"><a href="#top">Top&nbsp;<img
+          src="shared/topicon.gif" alt="go to TOC"></a></p>
+    <h2 style="color: rgb(127, 127, 127);"><a name="Install"></a>4.
+      Installation Instructions</h2>
+    <p>Download and unzip the specifications bundle. The bundle unzips
+      into the subdirectory <span style="font-family: monospace;">javacard_specifications-3_0_5-RR</span>,
+      within which you will find the subdirectory <span
+        style="font-family: monospace;"></span><span style="font-family:
+        monospace;">classic<span style="font-family:
+          Arial,Helvetica,FreeSans,&quot;Luxi-sans&quot;,&quot;Nimbus
+          Sans L&quot;,sans-serif;">.</span></span><br>
+    </p>
+    <p>Within the <span style="font-family: monospace;">classic</span>
+      subdirectory you will find the specifications:<br>
+    </p>
+    <ul style="color: rgb(0, 0, 0);">
+      <li><code>api_classic</code> - contains the <a>Java Card API
+          specification</a> for the Classic Edition in Javadoc<sup><small>TM</small></sup>
+        tool HTML format. These can be viewed in most browsers but do
+        not render well in Mozilla Firefox 3.0.10.<br>
+        <code></code></li>
+      <li><code>jcre_classic</code> - contains the Java Card runtime
+        environment specification for the Classic Edition in PDF format
+        (<code style="font-family: monospace;"><a>JCREspecCLASSIC-3_0_5-RR.pdf</a></code>).</li>
+      <li><code>jcvm_classic</code> - contains the Java Card virtual
+        machine specification for the Classic Edition in PDF format (<code
+          style="font-family: monospace;"><a>JCVMspecCLASSIC-3_0_5-RR.pdf</a></code>).
+
+
+
+
+
+
+
+      </li>
+    </ul>
+    <p class="navtop"><a href="#top">Top&nbsp;<img
+          src="shared/topicon.gif" alt="go to TOC"></a></p>
+    <h2 style="color: rgb(0, 0, 0);"><a style="color: rgb(127, 127,
+        127);" name="5._Changes_in_the_Classic_Edition_"></a><span
+        style="color: rgb(127, 127, 127);">5. Changes in the Classic
+        Edition Specifications Since Version 3.0.4</span><br>
+    </h2>
+    <span style="color: rgb(0, 0, 0);">The following sections describe
+      the changes to the Classic Edition specifications for the Java
+      Card platform since the Version 3.0.4 release.</span><span
+      style="font-weight: bold; color: rgb(0, 0, 0);"></span><br>
+    <h3 style="color: rgb(127, 127, 127);"><a name="API_Classic"></a>Application
+Programming Interface, Version 3.0.5, Classic Edition</h3>
+    <p>This section describes the changes to the <i>Application
+        Programming Interface Specification, Java Card Platform, Version
+        3.0.5, Classic Edition</i> since the Version 3.0.4 release. </p>
+    The export files associated with the API packages of the Java Card
+    Platform, Classic Edition, are included in the reference
+    implementation bundle. The export files are subject to change until
+    the final release. The new package version numbers are:<br>
+    <ul>
+      <ul>
+        <li>javacard.framework - version 1.6</li>
+        <li>javacard.security - version 1.6</li>
+        <li>javacardx.crypto - version 1.6</li>
+      </ul>
+      <ul>
+        <li>javacardx.apdu.util - version 1.0</li>
+        <li>javacardx.biometry1toN - version 1.0<br>
+        </li>
+        <li>javacardx.security -version 1.0<br>
+        </li>
+      </ul>
+    </ul>
+    <h4>Summary</h4>
+    Updates to the API specification, Version 3.0.5, since Version 3.0.4
+    include:<br>
+    <ul style="font-weight: bold;">
+      <li>javacard.framework</li>
+      <ul>
+        <li><span style="font-weight: bold;">javacard.framework.APDU</span></li>
+        <ul>
+          <li><span style="font-weight: normal;">Added the new constants
+              - </span><span style="font-family: monospace;
+              font-weight: normal">PROTOCOL_MEDIA_CONTACTLESS_TYPE_F</span>
+            <span style="font-weight: normal;"> and </span><span
+              style="font-family:monospace; font-weight: normal">
+              PROTOCOL_MEDIA_HCI_APDU_GATE </span> <span
+              style="font-weight: normal;">to support JIS X 6319-4:2010
+              transport protocol Type F and Transport protocol Media -
+              APDU over HCI defined for the APDU gate in ETSI TS 102 622
+              respectively.</span> </li>
+        </ul>
+        <li style="color: rgb(0, 0, 0);">javacard.framework.OwnerPINBuilder</li>
+        <ul>
+          <li><span style="font-weight: normal;">New class - </span><span
+              style="font-family: monospace; font-weight: normal">
+              OwnerPINBuilder. </span> <span style="font-weight:
+              normal;">This class is factory for Owner PIN objects.</span></li>
+        </ul>
+        <li style="color: rgb(0, 0, 0);">javacard.framework.OwnerPINx</li>
+        <ul>
+          <li><span style="font-weight: normal;">New interface - </span><span
+              style="font-family:monospace; font-weight: normal">
+              OwnerPINx. </span> <span style="font-weight: normal;">This
+
+
+
+              interface represents an Owner PIN, extends Personal
+              Identification Number functionality as defined in the </span>
+            <span style="font-family:monospace; font-weight: normal">PIN</span><span
+              style="font-weight: normal;"> interface, and provides the
+              ability to update the PIN, update the try limit and try
+              counter and thus owner functionality.</span></li>
+        </ul>
+        <li style="color: rgb(0, 0, 0);">javacard.framework.OwnerPINxWithPredecrement</li>
+        <ul>
+          <li><span style="font-weight: normal;">New interface - </span><span
+              style="font-family:monospace; font-weight: normal">
+              OwnerPINxWithPredecrement. </span> <span
+              style="font-weight: normal;">This interface extends the </span>
+            <span style="font-family:monospace; font-weight: normal">OwnerPINx</span><span
+              style="font-weight: normal;"> interface, to support the
+              decrementing of the tries counter before any PIN
+              validation attempts.</span></li>
+        </ul>
+        <li style="color: rgb(0, 0, 0);">javacard.framework.SensitiveArrays</li>
+        <ul>
+          <li><span style="font-weight: normal;">New class - </span><span
+              style="font-family:monospace; font-weight: normal">
+              SensitiveArrays. </span> <span style="font-weight:
+              normal;">This class provides methods for creating and
+              handling integrity-sensitive array objects.</span></li>
+        </ul>
+        <li style="color: rgb(0, 0, 0);">javacard.framework.Util</li>
+        <ul>
+          <li><span style="font-weight: normal;">Added methods </span><span
+              style="font-family:monospace; font-weight: normal"> arrayFill
+              </span><span style="font-weight: normal;">
+              which fills an array in an atomic way, and </span><span style="font-family:monospace;
+              font-weight: normal">arrayEqual</span>. <span
+              style="font-weight: normal;">which compares two arrays.</span></li>
+       </ul>
+      </ul>
+      <li>javacard.security</li>
+      <ul>
+        <li><span style="font-weight: bold;">Diffie-Hellman modular
+            exponentiation</span></li>
+        <ul>
+          <li><span style="font-weight: normal;">New interfaces - </span><span
+              style="font-family:monospace; font-weight: normal"> DHKey,
+              DHPrivateKey, </span><span style="font-weight: normal;">
+              and </span><span style="font-family:monospace;
+              font-weight: normal">DHPublicKey</span>. <span
+              style="font-weight: normal;">These interfaces support
+              Diffie-Hellman modular exponentiation.</span></li>
+        </ul>
+        <li><span style="font-weight: bold;">Domain Data Conservation</span></li>
+        <ul>
+          <li><span style="font-weight: normal;">Added constants </span><span
+              style="font-family:monospace; font-weight: normal">
+              ALG_TYPE_DH_PARAMETERS, ALG_TYPE_DSA_PARAMETERS,
+              ALG_TYPE_EC_F2M_PARAMETERS, ALG_TYPE_EC_FP_PARAMETERS </span><span
+              style="font-weight: normal;"> and method </span><span
+              style="font-family:monospace; font-weight: normal">
+              buildKeyWithSharedDomain(byte algorithmicKeyType, byte
+              keyMemoryType, Key domainParameters, boolean
+              keyEncryption)</span> <span style="font-weight: normal;">
+              to class </span><span style="font-family:monospace;
+              font-weight: normal">javacard.security.KeyBuilder</span> <span
+              style="font-weight: normal;"> to support Domain Data
+              Conservation for Diffie-Hellman, Elliptic Curve and DSA
+              keys</span> </li>
+        </ul>
+        <li><span style="font-weight: bold;">OneShot inner classes</span></li>
+        <ul>
+          <li><span style="font-weight: normal;">Added classes</span><span
+              style="font-family:monospace; font-weight: normal">
+              javacard.security.Signature.OneShot,
+              javacard.security.RandomData.OneShot,
+              javacard.security.InitializedMessageDigest.OneShot </span><span
+              style="font-weight: normal;"> and </span><span
+              style="font-family:monospace; font-weight: normal">
+              javacard.security.MessageDigest.OneShot</span> <span
+              style="font-weight: normal;"> to support efficient
+              one-shot, signing, verification, random number generation
+              and hashing operations.</span> </li>
+        </ul>
+        <li><span style="font-weight: bold;">RSA 3K support</span></li>
+        <ul>
+          <li><span style="font-weight: normal;">Added new constant </span><span
+              style="font-family:monospace; font-weight: normal">
+              LENGTH_RSA_3072 </span><span style="font-weight: normal;">
+              to support 3K length for RSA keys.</span> </li>
+        </ul>
+        <li><span style="font-weight: bold;">javacard.security.RandomData</span></li>
+        <ul>
+          <li><span style="font-weight: normal;">Added new constants </span><span
+              style="font-family:monospace; font-weight: normal">
+              ALG_FAST, ALG_KEY_GENERATION, ALG_PRESEEDED_DRBG ALG_TRNG</span><span
+              style="font-weight: normal;"> and methods </span><span
+              style="font-family:monospace; font-weight: normal">
+              getAlgorithm()</span><span style="font-weight: normal;">
+              and </span><span style="font-family:monospace;
+              font-weight: normal"> nextBytes(byte[] buffer, short
+              offset, short length)</span> <span style="font-weight:
+              normal;"> to class </span><span
+              style="font-family:monospace; font-weight: normal">javacard.security.RandomData.</span>
+          </li>
+        </ul>
+        <li><span style="font-weight: bold;">javacard.security.MessageDigest</span></li>
+        <ul>
+          <li><span style="font-weight: normal;">Added new constants </span><span
+              style="font-family:monospace; font-weight: normal">
+              ALG_SHA3_224, ALG_SHA3_256, ALG_SHA3_384, ALG_SHA3_512,
+              LENGTH_SHA3_224, LENGTH_SHA3_256, LENGTH_SHA3_384</span><span
+              style="font-weight: normal;"> and </span><span
+              style="font-family:monospace; font-weight: normal">
+              LENGTH_SHA3_512</span><span style="font-weight: normal;">
+              to support SHA3</span> </li>
+        </ul>
+        <li><span style="font-weight: bold;">javacard.security.Signature</span></li>
+        <ul>
+          <li><span style="font-weight: normal;">Added method </span><span
+              style="font-family:monospace; font-weight: normal">
+              verifyPreComputedHash(byte[] hashBuff, short hashOffset,
+              short hashLength, byte[] sigBuff, short sigOffset, short
+              sigLength)</span><span style="font-weight: normal;"> to
+              support verification of pre-computed hash. </span> </li>
+          <li><span style="font-weight: normal;">Added constants</span><span
+              style="font-family:monospace; font-weight: normal">
+              SIG_CIPHER_ECDSA_PLAIN</span><span style="font-weight:
+              normal;"> to support plain ECDSA. </span> </li>
+          <li><span style="font-weight: normal;">Added new constants </span><span
+              style="font-family:monospace; font-weight: normal">
+              ALG_AES_CMAC_128 </span><span style="font-weight:
+              normal;"> and </span> <span
+              style="font-family:monospace; font-weight: normal">
+              SIG_CIPHER_AES_CMAC128</span><span style="font-weight:
+              normal;"> to support AES CMAC signature algorithm</span> </li>
+        </ul>
+      </ul>
+      <li>javacardx.apdu.util</li>
+      <ul>
+        <li><span style="font-weight: normal;">Extension package </span><span
+            style="font-family: monospace;font-weight: normal;">javacardx.apdu.util
+
+
+
+          </span><span style="font-weight: normal;">added that contains
+          </span><span style="font-family: monospace;font-weight:
+            normal;">APDUUtil </span><span style="font-weight: normal;">class
+
+
+            which contains utility functions to parse CLA byte from a
+            command APDU.</span><br>
+        </li>
+      </ul>
+      <li>javacardx.biometry1toN</li>
+      <ul>
+        <li><span style="font-weight: normal;">Extension package </span><span
+            style="font-family: monospace;font-weight: normal;">javacardx.biometry1toN
+
+
+          </span> <span style="font-weight: normal;">added that
+            contains functionality for implementing a 1:N biometric
+            framework on the Java Card platform. </span></li>
+      </ul>
+      <li>javacardx.crypto</li>
+      <ul>
+        <li><span style="font-weight: bold;">javacardx.crypto.Cipher</span></li>
+        <ul>
+          <ul>
+            <li><span style="font-weight: normal;">Added new constants </span><span
+                style="font-family:monospace; font-weight: normal">
+                ALG_SHA3_224, ALG_SHA3_256, ALG_SHA3_384, ALG_SHA3_512,
+                LENGTH_SHA3_224, LENGTH_SHA3_256, LENGTH_SHA3_384</span><span
+                style="font-weight: normal;"> and </span><span
+                style="font-family:monospace; font-weight: normal">
+                LENGTH_SHA3_512</span><span style="font-weight: normal;">
+                to support SHA3</span> </li>
+            <li><span style="font-weight: normal;">Added new extension
+                class</span><span style="font-family:monospace;
+                font-weight: normal"> javacardx.crypto.Cipher.OneShot</span><span
+                style="font-weight: normal;"> to support efficient
+                one-shot cryptographic operations.</span> </li>
+            <li><span style="font-weight: normal;">Added new constant </span><span
+                style="font-family:monospace; font-weight: normal">
+                ALG_AES_CTR</span><span style="font-weight: normal;"> to
+                support a cipher using AES in counter (CTR) mode.</span>
+            </li>
+            <li><span style="font-weight: normal;">Added new constants </span><span
+                style="font-family:monospace; font-weight: normal">
+                PAD_PKCS1_OAEP_SHA224, PAD_PKCS1_OAEP_SHA256,
+                PAD_PKCS1_OAEP_SHA384</span><span style="font-weight:
+                normal;"> and </span><span
+                style="font-family:monospace; font-weight: normal">
+                PAD_PKCS1_OAEP_SHA512</span><span style="font-weight:
+                normal;"> to extend PKCS#1-OAEP scheme support to
+                SHA224, SHA256, SHA384 and SHA512</span> </li>
+          </ul>
+        </ul>
+        <li style="color: rgb(0, 0, 0);">javacardx.crypto.AEADCipher</li>
+        <ul>
+          <li><span style="font-weight: normal;">New abstract class </span><span
+              style="font-family:monospace; font-weight: normal">
+              javacardx.crypto.AEADCipher</span><span
+              style="font-weight: normal;"> to support Authenticated
+              Encryption with Associated Data (AEAD) ciphers. Only GCM
+              and CCM modes of operation for AES are supported in this
+              version of the spec.</span> </li>
+        </ul>
+      </ul>
+      <li>javacardx.security<br>
+        <ul>
+          <li><span style="font-weight: normal;">Extension package </span><span
+              style="font-family: monospace;font-weight: normal;">javacardx.security</span>
+            <span style="font-weight: normal;"> added that contains
+              functionality, for implementing security countermeasures
+              to protect security relevant applet assets on the Java
+              Card platform. The package contains </span><span
+              style="font-family: monospace;font-weight: normal;">SensitiveResult</span>
+            <span style="font-weight: normal;"> class which provides
+              methods for asserting results of sensitive functions. List
+              of API functions that have been updated to support usage
+              of this functionality can be found in the specification
+              for this class</span> </li>
+        </ul>
+      </li>
+      <li>javacardx.framework.util<br>
+        <ul>
+          <li><span style="font-weight: normal;">Added methods</span><span
+              style="font-family: monospace;font-weight: normal;"> arrayFillGeneric</span>
+            <span style="font-weight: normal;"> and
+                <span style="font-family: monospace;font-weight: normal;">arrayFillGenericNonAtomic </span>
+                <span style="font-weight: normal;"> to class <span style="font-family: monospace;font-weight: normal;">ArrayLogic</span>.</span> </li>
+        </ul>
+      </li>
+    </ul>
+    <h3 style="color: rgb(127, 127, 127);">Runtime Environment
+      Specification, Version 3.0.5, Classic Edition<br>
+    </h3>
+    <p>This section describes the changes to the <i>Runtime Environment
+        Specification, Java Card Platform, Version 3.0.5, Classic
+        Edition</i> since the Version 3.0.4 release. </p>
+    <h4>Summary</h4>
+    Updates to the Runtime Environment specification, Version 3.0.5,
+    since Version 3.0.4 include: <br>
+    <ul style="color: rgb(0, 0, 0);">
+      <li>Reformatting and bug fixes </li>
+    </ul>
+    <dl style="color: rgb(0, 0, 0);">
+      <ul>
+      </ul>
+    </dl>
+    <h3 style="color: rgb(127, 127, 127);">Virtual Machine
+      Specification, Version 3.0.5, Classic Edition<br>
+    </h3>
+    <span style="color: rgb(0, 0, 0);">Tools related to CAP file generation and verification in the Java Card Development Kit by Oracle,
+        have been updated to support JDK 7 class format. Virtual Machine Specification, Java
+      Card Platform, Classic Edition, however, were not changed to provide this support. The changes to the </span><i
+      style="color: rgb(0, 0, 0);">Virtual Machine Specification, Java
+      Card Platform, Version 3.0.5, Classic Edition</i><span
+      style="color: rgb(0, 0, 0);"> since the Version 3.0.4 release
+      include:<br>
+      <br>
+    </span>
+    <ul style="color: rgb(0, 0, 0);">
+      <li>Reformatting and bug fixes</li>
+    </ul>
+    <p class="navtop"><a href="#top">Top&nbsp;<img
+          src="shared/topicon.gif" alt="go to TOC"></a></p>
+    <a name="Known"></a>
+    <h2><b><span style="color: rgb(127, 127, 127);">6. Bugs Fixed in
+          Version 3.0.5</span><br>
+      </b></h2>
+    This section describes the bugs that have been fixed in this release
+    of the Java Card specifications, Classic Edition, Version 3.0.5.<br>
+    <br>
+    <table style="width: 100%;" cellpadding="2" cellspacing="5">
+      <thead><tr>
+          <td style="vertical-align: top;"><span style="font-weight:
+              bold; color: rgb(127, 127, 127);">BUG ID</span><br>
+          </td>
+          <td style="vertical-align: top;"><span style="font-weight:
+              bold; color: rgb(127, 127, 127);">DESCRIPTION</span><br>
+          </td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top;"><font size="-1">JCCL-2873</font></td>
+          <td style="vertical-align: top;">
+            <p><font size="-1">SPEC: javadoc for
+                javacard.security.KeyAgreement.ALG_EC_SVDP_DH_PLAIN_XY
+                should be clarified</font></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top;"><font size="-1">JCCL-2746</font></td>
+          <td style="vertical-align: top;"><font size="-1">JavaDoc:
+              JCSystem.getPreviousContextAID()</font></td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top;"><font size="-1">JCCL-2692</font></td>
+          <td style="vertical-align: top;"><font size="-1">[SC] It's not
+              clear in JCVM that defining an initialized non-primitive
+              final static field in an interface is prohibited</font></td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top;"><font size="-1">JCCL-2678</font></td>
+          <td style="vertical-align: top;"><font size="-1">Key check
+              requirements in API spec for the init methods of
+              Signature, Cipher, KeyAgrement class and
+              KeyPair.genKeyPair method unclear<br>
+            </font></td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top;"><font size="-1">JCCL-2873</font></td>
+          <td style="vertical-align: top;"><font size="-1">SPEC: javadoc
+              for javacard.security.KeyAgreement.ALG_EC_SVDP_DH_PLAIN_XY
+              should be clarified</font></td>
+        </tr>
+        <tr>
+          <td style="vertical-align: top;"><font size="-1">JCCL-2657</font></td>
+          <td style="vertical-align: top;"><font size="-1">bertlv spec
+              clarification needed</font></td>
+        </tr>
+      </thead>
+    </table>
+    <br>
+    <p class="navtop"><a href="#top">Top&nbsp;<img
+          src="shared/topicon.gif" alt="go to TOC"></a></p>
+    <a name="Feedback"></a><br>
+    <h2><b><span style="color: rgb(127, 127, 127);">7. Product
+          Information</span><br>
+      </b></h2>
+    <p>The Java Card technology web site is <a
+        href="http://www.oracle.com/technetwork/java/javacard">http://www.oracle.com/technetwork/java/javacard</a>.</p>
+    <p>Visit this website to access most up-to-date information on the following: </p>
+    <ul>
+      <li>Product news and reviews </li>
+      <li>Release notes and product documentation </li>
+    </ul>
+    <p><br>
+    </p>
+    <p class="navtop"><a href="#top">Top&nbsp;<img
+          src="shared/topicon.gif" alt="go to TOC"></a></p>
+    <hr class="light">
+    <p>
+ <p>Copyright © 1998, 2015,&nbsp;Oracle and/or its affiliates. All
+rights reserved.</p>
+<p>This software and related documentation are provided under a
+license agreement containing restrictions on use and disclosure
+and are protected by intellectual property laws. Except as
+expressly permitted in your license agreement or allowed by law,
+you may not use, copy, reproduce, translate, broadcast, modify,
+license, transmit, distribute, exhibit, perform, publish, or
+display any part, in any form, or by any means. Reverse
+engineering, disassembly, or decompilation of this software,
+unless required by law for interoperability, is prohibited.</p>
+<p>The information contained herein is subject to change without
+notice and is not warranted to be error-free. If you find any
+errors, please report them to us in writing.</p>
+<p>If this is software or related documentation that is delivered
+to the U.S. Government or anyone licensing it on behalf of the
+U.S. Government, the following notice is applicable:</p>
+<p>U.S. GOVERNMENT END USERS: Oracle programs, including any
+operating system, integrated software, any programs installed on
+the hardware, and/or documentation, delivered to U.S. Government
+end users are "commercial computer software" pursuant to the
+applicable Federal Acquisition Regulation and agency-specific
+supplemental regulations. As such, use, duplication, disclosure,
+modification, and adaptation of the programs, including any
+operating system, integrated software, any programs installed on
+the hardware, and/or documentation, shall be subject to license
+terms and license restrictions applicable to the programs. No
+other rights are granted to the U.S. Government.</p>
+<p>This software or hardware is developed for general use in a
+variety of information management applications. It is not
+developed or intended for use in any inherently dangerous
+applications, including applications that may create a risk of
+personal injury. If you use this software or hardware in
+dangerous applications, then you shall be responsible to take
+all appropriate fail-safe, backup, redundancy, and other
+measures to ensure its safe use. Oracle Corporation and its
+affiliates disclaim any liability for any damages caused by use
+of this software or hardware in dangerous applications.</p>
+<p>Oracle and Java are registered trademarks of Oracle and/or its
+affiliates. Other names may be trademarks of their respective
+owners.</p>
+<p>Intel and Intel Xeon are trademarks or registered trademarks of
+Intel Corporation. All SPARC trademarks are used under license
+and are trademarks or registered trademarks of SPARC
+International, Inc. AMD, Opteron, the AMD logo, and the AMD
+Opteron logo are trademarks or registered trademarks of Advanced
+Micro Devices. UNIX is a registered trademark of The Open Group.</p>
+<p>This software or hardware and documentation may provide access
+to or information on content, products, and services from third
+parties. Oracle Corporation and its affiliates are not
+responsible for and expressly disclaim all warranties of any
+kind with respect to third-party content, products, and
+services. Oracle Corporation and its affiliates will not be
+responsible for any loss, costs, or damages incurred due to your
+access to or use of third-party content, products, or services.</p>
+</div>
+</div>
+
+    </p>
+  </body>
+</html>
